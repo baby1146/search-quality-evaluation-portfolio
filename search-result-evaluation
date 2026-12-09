@@ -1,0 +1,80 @@
+ Search Result Evaluation
+
+1. Objective
+
+To demonstrate the ability to understand user search intent and evaluate search results based on relevance, usefulness, and source reliability.
+
+2. User Search Query
+
+Query: Best laptops for students under ₹50,000 in India.
+
+3. Understanding User Intent
+
+The user is looking for a laptop suitable for student activities within a budget of ₹50,000.
+
+The expected results should provide:
+
+- Laptops within the specified budget.
+- Suitable performance for studying and everyday tasks.
+- Important specifications such as RAM, storage, and processor.
+- Reliable product information and comparisons.
+
+4. Search Result Evaluation
+
+The following are illustrative examples created for practice, not actual live search results.
+
+Result 1: Laptop Comparison Article
+
+Content: A comparison of different student laptops within the user's budget.
+
+Relevance: High
+
+Reason: It directly addresses the budget and compares multiple laptop options.
+
+Evaluation: Useful if the specifications, prices, and product information are accurate and up to date.
+
+Result 2: Premium Gaming Laptop Article
+
+Content: An article discussing high-performance gaming laptops costing above ₹80,000.
+
+Relevance: Low
+
+Reason: The products do not match the user's specified budget.
+
+Evaluation: Although the information may be useful for another audience, it does not satisfy this user's search intent.
+
+Result 3: Online Laptop Shopping Page
+
+Content: A shopping page displaying different laptop models and prices.
+
+Relevance: High
+
+Reason: It allows the user to explore and compare laptops within the required budget.
+
+Evaluation: Product prices, specifications, seller information, and availability should be checked before considering the result reliable.
+
+5. Comparison Summary
+
+Evaluation Factor| Result 1| Result 2| Result 3
+Query relevance| High| Low| High
+Budget match| To verify| No| To verify
+User usefulness| High| Low| High
+Information reliability| To verify| To verify| To verify
+
+6. Final Assessment
+
+Results 1 and 3 are more relevant because they are aligned with the user's budget and shopping requirements.
+
+Result 2 has low relevance because it focuses on products outside the specified budget.
+
+A good search result should satisfy the user's intent, provide useful information, and contain accurate and trustworthy content.
+
+7. Skills Demonstrated
+
+- Understanding search intent.
+- Evaluating search result relevance.
+- Comparing online information.
+- Identifying budget and requirement mismatches.
+- Critical thinking.
+- Attention to detail.
+
